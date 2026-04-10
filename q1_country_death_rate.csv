@@ -1,0 +1,244 @@
+location,total_cases,total_deaths,death_rate_pct
+Yemen,11945,2159,18.07
+Sudan,63993,5046,7.89
+Syria,57423,3163,5.51
+Somalia,27334,1361,4.98
+Peru,4526977,220975,4.88
+Egypt,516023,24830,4.81
+Mexico,7619458,334551,4.39
+"Bosnia and Herzegovina",403666,16392,4.06
+Liberia,8090,294,3.63
+Afghanistan,235214,7998,3.4
+Ecuador,1077445,36050,3.35
+Niger,9518,315,3.31
+Myanmar,642885,19494,3.03
+Malawi,89168,2686,3.01
+Gambia,12627,372,2.95
+Bulgaria,1329988,38700,2.91
+"North Macedonia",350924,9978,2.84
+Paraguay,735759,19880,2.7
+Tunisia,1153361,29423,2.55
+Algeria,272139,6881,2.53
+Chad,7702,194,2.52
+"South Africa",4072765,102595,2.52
+"Sri Lanka",672798,16907,2.51
+Haiti,34456,860,2.5
+Namibia,172533,4108,2.38
+Indonesia,6829399,162059,2.37
+Honduras,472896,11114,2.35
+Jamaica,157181,3611,2.3
+"Trinidad and Tobago",191496,4390,2.29
+Mali,33166,743,2.24
+Colombia,6391876,142727,2.23
+Hungary,2230800,49053,2.2
+Senegal,89485,1971,2.2
+Cambodia,139319,3056,2.19
+Bahamas,39127,849,2.17
+Zimbabwe,266386,5740,2.15
+Uganda,172154,3632,2.11
+"El Salvador",201920,4230,2.09
+Madagascar,68567,1428,2.08
+Ukraine,5532777,109920,1.99
+Lesotho,36138,709,1.96
+Tanzania,43230,846,1.96
+Armenia,452273,8777,1.94
+Pakistan,1580631,30656,1.94
+Romania,3541619,68825,1.94
+Iran,7627863,146837,1.93
+Moldova,637520,12245,1.92
+Eswatini,75356,1427,1.89
+Brazil,37511921,702116,1.87
+Bolivia,1212147,22387,1.85
+Guinea-Bissau,9614,177,1.84
+"Burkina Faso",22139,400,1.81
+Poland,6670799,120726,1.81
+Angola,107481,1937,1.8
+Comoros,9109,160,1.76
+Guyana,74443,1302,1.75
+Suriname,82501,1406,1.7
+Russia,24268728,403188,1.66
+Kenya,344106,5689,1.65
+Guatemala,1250371,20203,1.62
+"Antigua and Barbuda",9106,146,1.6
+Philippines,4173631,66864,1.6
+Cameroon,125246,1974,1.58
+"Sierra Leone",7979,126,1.58
+Mauritania,63872,997,1.56
+Congo,25227,389,1.54
+Ethiopia,501193,7574,1.51
+Nicaragua,16185,245,1.51
+"Democratic Republic of Congo",101009,1474,1.46
+Bangladesh,2051348,29499,1.44
+"Papua New Guinea",46864,670,1.43
+Croatia,1317144,18752,1.42
+"Saint Lucia",30282,410,1.35
+Argentina,10101218,130663,1.29
+Fiji,69047,885,1.28
+"Saint Vincent and the Grenadines",9674,124,1.28
+Kazakhstan,1504370,19072,1.27
+Libya,507269,6437,1.27
+Morocco,1279115,16305,1.27
+Azerbaijan,835757,10353,1.24
+Grenada,19693,238,1.21
+Guinea,38572,468,1.21
+Djibouti,15690,189,1.2
+Nepal,1003450,12031,1.2
+Chile,5401126,64482,1.19
+India,45041748,533623,1.18
+Nigeria,267188,3155,1.18
+"Sao Tome and Principe",6771,80,1.18
+Kosovo,274279,3212,1.17
+Zambia,349842,4077,1.17
+Oman,399449,4628,1.16
+Canada,4819055,55282,1.15
+Kyrgyzstan,88953,1024,1.15
+"Saudi Arabia",841469,9646,1.15
+"United States",103436829,1193165,1.15
+Slovakia,1878002,21227,1.13
+Rwanda,133264,1468,1.1
+Albania,335047,3605,1.08
+"Equatorial Guinea",17130,183,1.07
+Montenegro,251280,2654,1.06
+Venezuela,552695,5856,1.06
+Iraq,2465545,25375,1.03
+Eritrea,10189,103,1.01
+Sweden,2755181,27399,0.99
+Belize,71414,688,0.96
+Mozambique,233843,2252,0.96
+"Cote d'Ivoire",88434,835,0.94
+"United Kingdom",24974629,232112,0.93
+Georgia,1863615,17150,0.92
+Czechia,4761919,43509,0.91
+Lebanon,1239904,10947,0.88
+Bermuda,18860,165,0.87
+Spain,13980340,121852,0.87
+Botswana,330696,2801,0.85
+"British Virgin Islands",7557,64,0.85
+Ghana,172062,1462,0.85
+Panama,1044821,8748,0.84
+"Sint Maarten (Dutch part)",11051,92,0.83
+"French Polynesia",79387,650,0.82
+Jordan,1746997,14122,0.81
+Palestine,703228,5708,0.81
+Guam,52287,419,0.8
+"South Sudan",18823,147,0.78
+Cuba,1113662,8530,0.77
+"Solomon Islands",25954,199,0.77
+"Costa Rica",1234701,9372,0.76
+Finland,1499712,11466,0.76
+Latvia,977765,7475,0.76
+Malta,122796,922,0.75
+Italy,26781078,197307,0.74
+Slovenia,1356582,10083,0.74
+Uruguay,1041346,7682,0.74
+"Central African Republic",15441,113,0.73
+Togo,39530,290,0.73
+Belarus,994037,7118,0.72
+Lithuania,1369355,9810,0.72
+Thailand,4799180,34715,0.72
+Belgium,4872829,34339,0.7
+Malaysia,5309410,37351,0.7
+"Saint Kitts and Nevis",6607,46,0.7
+Serbia,2583470,18057,0.7
+Tajikistan,17786,125,0.7
+Greece,5673681,39258,0.69
+Aruba,44224,292,0.66
+Curacao,45883,305,0.66
+"Dominican Republic",661103,4384,0.66
+"Cape Verde",64474,417,0.65
+Gabon,49051,307,0.63
+Turkey,17004718,101419,0.6
+"East Timor",23460,138,0.59
+"Turks and Caicos Islands",6805,40,0.59
+Benin,28036,163,0.58
+Uzbekistan,175081,1016,0.58
+Montserrat,1403,8,0.57
+Ireland,1745088,9744,0.56
+Barbados,108582,593,0.55
+Gibraltar,20550,113,0.55
+"United States Virgin Islands",25389,132,0.52
+Portugal,5664109,28809,0.51
+Guadeloupe,203235,1021,0.5
+"San Marino",25292,126,0.5
+Estonia,610471,2998,0.49
+Martinique,230354,1104,0.48
+Kiribati,5085,24,0.47
+"Puerto Rico",1252713,5938,0.47
+Dominica,16047,74,0.46
+Germany,38437756,174979,0.46
+Mayotte,42027,187,0.44
+France,38997490,168091,0.43
+"French Guiana",98041,413,0.42
+"American Samoa",8359,34,0.41
+Liechtenstein,21588,89,0.41
+Kuwait,667290,2570,0.39
+Monaco,17181,67,0.39
+"New Caledonia",80163,314,0.39
+Norway,1512647,5732,0.38
+Austria,6082444,22534,0.37
+"Saint Martin (French part)",12324,46,0.37
+Vietnam,11624000,43206,0.37
+"Bonaire Sint Eustatius and Saba",11922,41,0.34
+Andorra,48015,159,0.33
+Mauritius,328167,1073,0.33
+Seychelles,51886,172,0.33
+Switzerland,4457868,14170,0.32
+Anguilla,3904,12,0.31
+"Isle of Man",38008,116,0.31
+Laos,219060,671,0.31
+Denmark,3435679,9693,0.28
+Netherlands,8640008,22986,0.27
+"Northern Mariana Islands",14912,41,0.27
+Israel,4841558,12707,0.26
+Luxembourg,393542,1000,0.25
+Jersey,66391,161,0.24
+"Wallis and Futuna",3760,9,0.24
+Bahrain,696614,1536,0.22
+Japan,33803572,74694,0.22
+"United Arab Emirates",1067030,2349,0.22
+Australia,11861161,25236,0.21
+Cyprus,696410,1451,0.21
+Mongolia,1011489,2136,0.21
+"Micronesia (country)",31765,65,0.2
+Guernsey,35326,67,0.19
+Reunion,494595,921,0.19
+Greenland,11971,21,0.18
+Samoa,17057,31,0.18
+Maldives,186694,316,0.17
+"New Zealand",2639048,4284,0.16
+Palau,6372,10,0.16
+Qatar,514524,690,0.13
+"Cayman Islands",31472,37,0.12
+China,99373219,122304,0.12
+Vanuatu,12019,14,0.12
+"Marshall Islands",16297,17,0.1
+"South Korea",34571873,35934,0.1
+Iceland,210374,186,0.09
+"Saint Barthelemy",5507,5,0.09
+"Faroe Islands",34658,28,0.08
+Singapore,3006155,2024,0.07
+Tonga,16976,12,0.07
+"Saint Pierre and Miquelon",3426,2,0.06
+Brunei,347723,179,0.05
+Bhutan,62697,21,0.03
+Burundi,54569,15,0.03
+"Cook Islands",7345,2,0.03
+Tuvalu,2943,1,0.03
+Nauru,5393,1,0.02
+"Falkland Islands",1923,0,0
+Niue,1074,0,0
+Pitcairn,4,0,0
+"Saint Helena",2166,0,0
+Tokelau,80,0,0
+Vatican,26,0,0
+England,NULL,NULL,NULL
+"Hong Kong",NULL,NULL,NULL
+Macao,NULL,NULL,NULL
+"North Korea",0,0,NULL
+"Northern Cyprus",NULL,NULL,NULL
+"Northern Ireland",NULL,NULL,NULL
+Scotland,NULL,NULL,NULL
+Taiwan,NULL,NULL,NULL
+Turkmenistan,0,0,NULL
+Wales,NULL,NULL,NULL
+"Western Sahara",NULL,NULL,NULL
